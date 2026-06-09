@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/mary.png</SourceFile>
+  <SourceTime>2026-05-05T18:57:41.6058625+05:00</SourceTime>
+  <DestFile>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/bin/DesktopGL/Content/mary.xnb</DestFile>
+  <DestTime>2026-05-05T18:58:45.7277592+05:00</DestTime>
+  <Importer>TextureImporter</Importer>
+  <ImporterTime>2025-10-20T19:25:32+05:00</ImporterTime>
+  <Processor>TextureProcessor</Processor>
+  <ProcessorTime>2025-10-20T19:25:32+05:00</ProcessorTime>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

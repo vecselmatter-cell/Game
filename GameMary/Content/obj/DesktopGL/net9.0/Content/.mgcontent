@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/mary.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/mary_portraits.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/parents_portraits.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/npc_people.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/parent_sprites.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/reception.jpg</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/gallery_corridor_1.jpg</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/gallery_corridor_2.jpg</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/gallery_painting.jpg</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/first_room.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/painting_choice_room.jpg</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/key_room.jpg</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/dirty_world_room.jpg</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/enemy_paintings.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/menu_new_game.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/menu_exit.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/bad_ending_new_game.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/bad_ending_exit.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/happy_ending_new_game.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/happy_ending_exit.png</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/dialog.spritefont</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/music_intro.mp3</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/music_gallery.mp3</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/music_dark_gallery.mp3</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/music_red_lady.mp3</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/music_happy_ending.mp3</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/music_bad_ending.mp3</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/lock_click.mp3</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/door_open.mp3</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/key_door_open.mp3</File>
+    <File>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/hit_thuds.mp3</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

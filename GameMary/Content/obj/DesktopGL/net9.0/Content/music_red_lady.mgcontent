@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/music_red_lady.mp3</SourceFile>
+  <SourceTime>2026-06-08T22:56:22.9678968+05:00</SourceTime>
+  <DestFile>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/bin/DesktopGL/Content/music_red_lady.xnb</DestFile>
+  <DestTime>2026-06-08T23:41:38.9649692+05:00</DestTime>
+  <Importer>Mp3Importer</Importer>
+  <ImporterTime>2025-10-20T19:25:32+05:00</ImporterTime>
+  <Processor>SongProcessor</Processor>
+  <ProcessorTime>2025-10-20T19:25:32+05:00</ProcessorTime>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput>
+    <string>/Users/evgeniapolakova/RiderProjects/GameMary/GameMary/Content/bin/DesktopGL/Content/music_red_lady.ogg</string>
+  </BuildOutput>
+</PipelineBuildEvent>
